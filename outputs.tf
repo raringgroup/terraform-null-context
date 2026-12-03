@@ -1,6 +1,6 @@
 ## ----------------------------------------------------------------------------
 ##  Copyright 2026 Raring Group LLC
-##  Copyright 2020-2022 Cloud Posse, LLC
+##  Copyright 2017-2020 Cloud Posse, LLC
 ##
 ##  Licensed under the Apache License, Version 2.0 (the "License");
 ##  you may not use this file except in compliance with the License.
@@ -122,7 +122,7 @@ output "normalized_context" {
 output "legacy" {
   value       = local.legacy_input
   description = <<-EOT
-  Backwards compatible for CloudPosse Module inputs, removes new attributes added.
+  Backwards compatible for upstream null-label module inputs, removes new attributes added.
   Merged but otherwise unmodified input to this module, to be used as context input to other modules.
   Note: this version will have null values as defaults, not the values actually used as defaults.
 EOT

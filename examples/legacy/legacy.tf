@@ -1,6 +1,5 @@
 ## ----------------------------------------------------------------------------
 ##  Copyright 2026 Raring Group LLC
-##  Copyright 2020-2022 Cloud Posse, LLC
 ##
 ##  Licensed under the Apache License, Version 2.0 (the "License");
 ##  you may not use this file except in compliance with the License.
@@ -20,6 +19,8 @@
 ##  This file contains code written only by Raring Group LLC
 ## ----------------------------------------------------------------------------
 
+# Intentional: this example uses the upstream registry label module on purpose,
+# to verify that `module.context.legacy` stays compatible with legacy label modules.
 module "legacy_label" {
   source  = "registry.terraform.io/cloudposse/label/null"
   version = "0.25.0" # requires Terraform >= 0.13.0
